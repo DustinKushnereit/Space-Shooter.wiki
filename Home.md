@@ -1,1 +1,3 @@
-This is the first game I made using code generated art. All the art, glow textures, and UI are designed by me. The movement controls are the arrow keys and the space bar fires three lasers at the enemy.
+This is the first game where I made all the art through code and did not import any art assets. All the art, glow textures, and UI are designed by me. Using this game as the basis I continued improving upon my "code art" with the next few projects. This project was made in one week during my sophomore year of college.
+
+The movement controls are the arrow keys and the space bar fires three lasers at the enemy.
