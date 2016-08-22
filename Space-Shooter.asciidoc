@@ -1,1 +1,0 @@
-This is the first game I made using code generated art. All the art, glow textures, and UI are designed by me.
