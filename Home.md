@@ -1,1 +1,1 @@
-Welcome to the Space-Shooter wiki!
+This is the first game I made using code generated art. All the art, glow textures, and UI are designed by me. The movement controls are the arrow keys and the space bar fires three lasers at the enemy.
